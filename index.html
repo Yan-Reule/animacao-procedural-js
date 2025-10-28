@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Animação com JavaScript</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  
+  <!-- 🎛️ PAINEL DE CONTROLE -->
+  <div class="controls">
+    <h3>🎮 Controles da Animação</h3>
+    
+    <label for="sizeInput">📏 Tamanhos dos Pontos:</label>
+    <input 
+      type="text" 
+      id="sizeInput" 
+      placeholder="Ex: 30,25,20,15,10"
+      value="30,35,25,30,40,50,50,40,35,25,15,15,15,15"
+    />
+    
+    <button onclick="Controls.updatePoints()">🔄 Atualizar Pontos</button>
+    
+    <div class="presets">
+      <strong>📋 Presets:</strong><br>
+      <button onclick="Controls.loadPreset('30,25,20,15,10')">Decrescente</button>
+      <button onclick="Controls.loadPreset('10,20,30,40,50')">Crescente</button>
+      <button onclick="Controls.loadPreset('50,10,50,10,50')">Alternado</button>
+      <button onclick="Controls.loadPreset('25,25,25,25')">Iguais</button>
+      <button onclick="Controls.loadPreset('60,5,60,5')">Grande/Pequeno</button>
+    </div>
+    
+    <div class="info">
+      <strong>💡 Dicas:</strong><br>
+      • Separe os números por vírgula<br>
+      • Primeiro número = líder (azul)<br>
+      • Valores entre 5 e 80 funcionam melhor<br>
+      • Quantos números = quantos pontos
+    </div>
+  </div>
+
+  <!-- 📦 MÓDULOS JAVASCRIPT -->
+  <script src="js/utils.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/mouse.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/controls.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
